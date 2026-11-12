@@ -5,12 +5,12 @@
 class Cli < Formula
   desc "The CLI for Humanitec, humctl."
   homepage "https://developer.humanitec.com/platform-orchestrator/cli/"
-  version "0.42.2"
+  version "0.42.3"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/humanitec/cli/releases/download/v0.42.2/cli_0.42.2_darwin_amd64.tar.gz"
-      sha256 "5d8d07db850023688d41d01514372ad53951a94182b3c8cfadbcce665d34efd3"
+      url "https://github.com/humanitec/cli/releases/download/v0.42.3/cli_0.42.3_darwin_amd64.tar.gz"
+      sha256 "355cf6f4bff4c0b8c19b035818a701ac8596266cb2b06b56a9d1f1d3a82e7baa"
 
       define_method(:install) do
         bin.install "humctl"
@@ -18,8 +18,8 @@ class Cli < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/humanitec/cli/releases/download/v0.42.2/cli_0.42.2_darwin_arm64.tar.gz"
-      sha256 "92d4f1bb057c478e0e0c834ddff1a007bf3e7b9f4ca87a6c5a9f0b0c89d1844c"
+      url "https://github.com/humanitec/cli/releases/download/v0.42.3/cli_0.42.3_darwin_arm64.tar.gz"
+      sha256 "1a1281d392dddd1bba5596835555f6c2df87aa84224356a5e32ce8e613fdf337"
 
       define_method(:install) do
         bin.install "humctl"
@@ -30,16 +30,16 @@ class Cli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/humanitec/cli/releases/download/v0.42.2/cli_0.42.2_linux_amd64.tar.gz"
-      sha256 "8904b23e71c4b78a8a038c1c40b1694a5e2ddf123703a37a3830aa285d747460"
+      url "https://github.com/humanitec/cli/releases/download/v0.42.3/cli_0.42.3_linux_amd64.tar.gz"
+      sha256 "43b8223e75d25b426b5e5dad155182f5cae88b5b0c6a9d1116aef975dcdddc73"
       define_method(:install) do
         bin.install "humctl"
         generate_completions_from_executable(bin/"humctl", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/humanitec/cli/releases/download/v0.42.2/cli_0.42.2_linux_arm64.tar.gz"
-      sha256 "155f021aa5154037838ee949a9fceb842fe7cbafa4cf917a0c9b9d4b01e4aafb"
+      url "https://github.com/humanitec/cli/releases/download/v0.42.3/cli_0.42.3_linux_arm64.tar.gz"
+      sha256 "f9029cba85efc618aee508c5b5b6c0e590329b8934b7ee2502dd2f038105997d"
       define_method(:install) do
         bin.install "humctl"
         generate_completions_from_executable(bin/"humctl", "completion")
